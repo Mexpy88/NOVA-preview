@@ -108,7 +108,7 @@ try {
   await tap(tel, 'Scansiona'); await tel.locator('.camera input[type=file]').setInputFiles(qr); await tel.getByRole('heading', { name: 'R9' }).waitFor(); await shot(tel, '17-scaffale');
 
   // Inventario alla cieca
-  await link(tel, /Conta questo scaffale/); await shot(tel, '18-conta');
+  await link(tel, /Conta questo scaffale/); await tel.getByText('Conta e scrivi quanti ne vedi').waitFor(); await shot(tel, '18-conta');
   assert.ok(!(await tel.locator('#view').innerText()).includes('120'), 'la quantità attesa non si mostra');
   for (const [i, n] of [30, 119, 10].entries()) { await tel.locator('#view .list .item').nth(i).click(); await keys(tel, n); await tap(tel, 'Conferma'); await tel.locator('.sheet').waitFor({ state: 'detached' }); }
   await tap(tel, /Ho finito/); await toast(tel, 'Corrette 1');

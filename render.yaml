@@ -1,7 +1,7 @@
-# Installazione di SOMA Magazzino su Render (cartella gestionale/).
+# Installazione di KERF HUB su Render (cartella gestionale/).
 services:
   - type: web
-    name: soma-magazzino
+    name: kerf-hub
     runtime: node
     region: frankfurt
     plan: 0.5c-512mb

@@ -422,7 +422,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const app = await createApp({ dbUrl: process.env.DATABASE_URL || `file:${join(ROOT, 'data', 'magazzino.db')}`, dbToken: process.env.DATABASE_TOKEN, setupCode: process.env.SETUP_CODE });
   const port = Number(process.env.PORT || 3000);
   app.server.listen(port, () => {
-    console.log(`SOMA Magazzino attivo: http://localhost:${port}`);
+    console.log(`KERF HUB attivo: http://localhost:${port}`);
     if (app.needsSetup) console.log(process.env.SETUP_CODE ? 'Primo avvio: usa il codice SETUP_CODE che hai impostato.' : `Primo avvio: codice di attivazione ${app.setup}`);
   });
 }

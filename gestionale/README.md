@@ -1,4 +1,4 @@
-# SOMA Magazzino
+# KERF HUB
 
 Gestionale condiviso per il magazzino del confezionato. Tutti lavorano sugli stessi dati, da telefono o PC,
 ognuno con il proprio PIN. È un'app separata da SOMA HUB (`../index.html`), che resta com'è.
