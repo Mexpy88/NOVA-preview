@@ -38,7 +38,9 @@ I dati stanno in `gestionale/data/magazzino.db`, che non va mai caricato su GitH
 
 Serve HTTPS (senza, la fotocamera dal vivo non parte) e un database che non si cancella.
 
-Su Render: nuovo *Web Service* da questo repository, *Root Directory* `gestionale`, *Build* `npm ci`, *Start* `npm start`,
+Installazione guidata su Render: <https://render.com/deploy?repo=https://github.com/Mexpy88/NOVA-preview/tree/claude/wizardly-davinci-cw4j43> (usa `../render.yaml`).
+
+A mano: nuovo *Web Service* da questo repository, *Root Directory* `gestionale`, *Build* `npm ci`, *Start* `npm start`,
 una sola istanza e un disco montato in `/var/data`. Senza disco i dati si perdono a ogni riavvio.
 
 | Variabile | A cosa serve |

@@ -1,0 +1,21 @@
+# Installazione di SOMA Magazzino su Render (cartella gestionale/).
+services:
+  - type: web
+    name: soma-magazzino
+    runtime: node
+    region: frankfurt
+    plan: 0.5c-512mb
+    rootDir: gestionale
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    disk: # qui vive il database: senza disco i dati si perdono a ogni riavvio
+      name: dati
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_URL
+        value: file:/var/data/magazzino.db
+      - key: SETUP_CODE # lo sceglie chi installa, serve solo al primo accesso
+        sync: false
