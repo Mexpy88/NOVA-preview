@@ -1,0 +1,21 @@
+{
+  "name": "soma-magazzino",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test --test-concurrency=1 tests/api.test.js",
+    "test:ui": "node tests/ui.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@libsql/client": "^0.18.0",
+    "qrcode-generator": "^2.0.4",
+    "xlsx": "^0.18.5",
+    "zxing-wasm": "^3.1.9"
+  }
+}
